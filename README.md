@@ -53,7 +53,7 @@ ReDoc → **http://127.0.0.1:8000/redoc**
 ---
 
 ## 📋 API Endpoints
-
+**Note:** curl commands are for Linux/Mac. Windows users can use the interactive Swagger UI at http://127.0.0.1:8000/docs — no curl needed.
 ### `POST /candidates` — Create a candidate
 
 ```bash
